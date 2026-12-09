@@ -1,4 +1,4 @@
-# Centro de incidencias — Chile (por comunidades)
+# Centro de incidencias — Chile (por comunidades).
 
 Aplicación web colaborativa para reportar y dar seguimiento a incidencias geolocalizadas **dentro de Chile**. La interfaz usa JavaScript y Leaflet; el backend está implementado en Django y utiliza MySQL.
 
